@@ -56,6 +56,7 @@
 - 自定义`QStyle`界面所有控件的风格，换肤效果的教程，自定义继承`QCommonStyle`的风格类【QtCustomStyleEx】
 - 预备知识：`QStyle`、`QCommonStyle`d等讲解  
 - [更换`Qt`应用程序的界面`UI`，实现换肤，改用自带其他默认`QStyle`风格样式](https://touwoyimuli.github.io/2019/08/29/%E6%9B%B4%E6%8D%A2%60Qt%60%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E7%95%8C%E9%9D%A2%60UI%60%EF%BC%8C%E5%AE%9E%E7%8E%B0%E6%8D%A2%E8%82%A4%EF%BC%8C%E6%94%B9%E7%94%A8%E8%87%AA%E5%B8%A6%E5%85%B6%E4%BB%96%E9%BB%98%E8%AE%A4%60QStyle%60%E9%A3%8E%E6%A0%BC%E6%A0%B7%E5%BC%8F/) 
+- [QStyle自定义重绘QSlider控件](https://touwoyimuli.github.io/2019/09/04/%60QStyle%60%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98%60QSlider%60%E6%8E%A7%E4%BB%B6/)
 
 <br>
 

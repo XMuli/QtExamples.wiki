@@ -41,8 +41,8 @@
 
 - 一个默认的`Qt Widget`项目 【空】
 - 元对象系统`moc`(**Meat-Object System**)的对象`MetaObject`和(含动态)属性`Propert`的用法【QtMeatObjectEx】
-- 初识`QString`函数，用`QString`显示2/8/10/16进制互相转化 【QtQStringEx】
-- `QString`常用的功能函数的介绍和用法 【QtQStringFunEx】
+- [`QString`在2,8,10,16进制之间转换](https://touwoyimuli.github.io/2019/09/15/QString%E5%9C%A82,8,10,16%E8%BF%9B%E5%88%B6%E4%B9%8B%E9%97%B4%E8%BD%AC%E6%8D%A2/) 【QtQStringEx】
+- [`QString`常用的功能函数的介绍和用法](https://touwoyimuli.github.io/2019/09/15/QString%E5%B8%B8%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD%E5%87%BD%E6%95%B0%E7%9A%84%E4%BB%8B%E7%BB%8D%E5%92%8C%E7%94%A8%E6%B3%95/) 【QtQStringFunEx】
 - `QSlider`的介绍和用法【QtQSliderEx】
 - `QSlider`移动条、`QScrollBar`滚动条、`QProgressBar`进度条控件的联动【QtQProgressBarEx】
 - `QSlider`仪表盘的用法【QtQdialQLCDEx】
@@ -56,7 +56,12 @@
 - 自定义`QStyle`界面所有控件的风格，换肤效果的教程，自定义继承`QCommonStyle`的风格类【QtCustomStyleEx】
 - 预备知识：`QStyle`、`QCommonStyle`d等讲解  
 - [更换`Qt`应用程序的界面`UI`，实现换肤，改用自带其他默认`QStyle`风格样式](https://touwoyimuli.github.io/2019/08/29/%E6%9B%B4%E6%8D%A2%60Qt%60%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E7%95%8C%E9%9D%A2%60UI%60%EF%BC%8C%E5%AE%9E%E7%8E%B0%E6%8D%A2%E8%82%A4%EF%BC%8C%E6%94%B9%E7%94%A8%E8%87%AA%E5%B8%A6%E5%85%B6%E4%BB%96%E9%BB%98%E8%AE%A4%60QStyle%60%E9%A3%8E%E6%A0%BC%E6%A0%B7%E5%BC%8F/) 
-- [QStyle自定义重绘QSlider控件](https://touwoyimuli.github.io/2019/09/04/%60QStyle%60%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98%60QSlider%60%E6%8E%A7%E4%BB%B6/)
+- [`QStyle`自定义重绘滑动条`QSlider`控件](https://touwoyimuli.github.io/2019/09/04/%60QStyle%60%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98%60QSlider%60%E6%8E%A7%E4%BB%B6/) 
+- [`QStyle`自定义重绘`QRubberBand`控件](https://touwoyimuli.github.io/2019/09/07/QStyle%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98QRubberBand%E6%8E%A7%E4%BB%B6/)
+- [重绘的`QStyle`中`sizeFromContents`()没有被调用](https://touwoyimuli.github.io/2019/09/17/%E9%87%8D%E7%BB%98%E7%9A%84QStyle%E4%B8%ADsizeFromContents()%E6%B2%A1%E6%9C%89%E8%A2%AB%E8%B0%83%E7%94%A8/) 
+- [`QStyle`之`PenStyle`的`CustomDashLine`使用](https://touwoyimuli.github.io/2019/09/09/QStyle%E4%B9%8BPenStyle%E7%9A%84CustomDashLine%E4%BD%BF%E7%94%A8/) 
+- [`QStyle`自定义重绘滑动条`QSlider`控件二](https://touwoyimuli.github.io/2019/09/17/QStyle%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98QSlider%E6%8E%A7%E4%BB%B6%E4%BA%8C/) 
+- [`QStyle`自定义重绘滚动条`QScrollBar`](https://touwoyimuli.github.io/2019/09/17/QStyle%E8%87%AA%E5%AE%9A%E4%B9%89%E9%87%8D%E7%BB%98QScrollBar/)
 
 <br>
 
